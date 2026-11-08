@@ -12,7 +12,7 @@
 | [ICML](ICML/README.md) | 2 |
 | [ICRA](ICRA/README.md) | 4 |
 | [IROS](IROS/README.md) | 3 |
-| [NeurIPS](NeurIPS/README.md) | 7 |
+| [NeurIPS](NeurIPS/README.md) | 6 |
 | [RA-L](RA-L/README.md) | 1 |
 | [TPAMI](TPAMI/README.md) | 1 |
 | [预印本](%E9%A2%84%E5%8D%B0%E6%9C%AC/README.md) | 2 |
