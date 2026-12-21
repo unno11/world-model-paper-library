@@ -4,6 +4,7 @@
 
 | 刊会 | 论文数 |
 | --- | --- |
+| [AAAI](AAAI/README.md) | 1 |
 | [CVPR](CVPR/README.md) | 1 |
 | [CoRL](CoRL/README.md) | 1 |
 | [ECCV](ECCV/README.md) | 3 |
